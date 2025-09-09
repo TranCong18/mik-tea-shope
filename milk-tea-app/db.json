@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "name": "chân châuuu",
+      "price": 5000,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Trà Sữa Matcha",
+      "price": 36000
+    },
+    {
+      "id": "3",
+      "name": "Trà Sữa Chocolate",
+      "price": 35000
+    }
+  ]
+}
